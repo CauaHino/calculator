@@ -1,0 +1,131 @@
+/* Estilos Generales */
+body {
+    font-family: 'Arial', sans-serif;
+    display: flex; /* Usa flexbox para centrar el contenido */
+    justify-content: center; /* Centrado horizontal */
+    align-items: center; /* Centrado vertical */
+    min-height: 100vh; /* Asegura que ocupe al menos el 100% de la altura de la ventana */
+    margin: 0;
+    background-color: #e0e0e0; /* Fondo neutro */
+    color: #333;
+}
+
+.calculator-container {
+    background-color: #1C1C1E; /* Fondo oscuro para la calculadora */
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2); /* Sombra para efecto 3D */
+    text-align: center;
+    width: 320px; /* Ancho fijo para la calculadora */
+}
+
+h1 {
+    color: white;
+    margin-bottom: 20px;
+    font-size: 2em;
+}
+
+/* Estilos de la Calculadora */
+.calculator {
+    display: grid;
+    grid-template-areas:
+        "display display display display"
+        "buttons buttons buttons buttons";
+    gap: 10px; /* Espacio entre los elementos de la cuadrícula */
+}
+
+.display {
+    grid-area: display; /* Ocupa el área definida como 'display' */
+    width: 100%;
+    padding: 20px;
+    font-size: 2.5em; /* Tamaño de fuente más grande */
+    text-align: right; /* Alinear texto a la derecha */
+    border: none;
+    border-radius: 10px;
+    background-color: #e0e0e0;
+    color: #333;
+    margin-bottom: 15px;
+    box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.1); /* Sombra interior para la pantalla */
+    box-sizing: border-box; /* Incluye padding y border en el width */
+    height: 70px;
+}
+
+.buttons {
+    grid-area: buttons; /* Ocupa el área definida como 'buttons' */
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 columnas de igual ancho */
+    gap: 10px; /* Espacio entre los botones */
+}
+
+.buttons button {
+    width: 100%; /* Asegura que los botones ocupen el ancho completo de su celda */
+    height: 60px;
+    font-size: 1.8em;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    color: #555;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.2s, transform 0.1s; /* Transiciones suaves */
+}
+
+.buttons button:hover {
+    background-color: #e0e0e0;
+    transform: translateY(-2px); /* Efecto ligero al pasar el mouse */
+}
+
+.buttons button:active {
+    background-color: #d0d0d0;
+    transform: translateY(0); /* Vuelve a la posición original al hacer clic */
+    box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.1); /* Sombra al hacer clic */
+}
+
+/* Estilos para botones específicos */
+.operator {
+    background-color: #ff9500; /* Naranja para operadores */
+    color: white;
+}
+
+.operator:hover {
+    background-color: #e68a00;
+}
+
+.operator:active {
+    background-color: #cc7a00;
+}
+
+.equals-button {
+    background-color: #4CAF50; /* Verde para el botón de igual */
+    color: white;
+    grid-column: span 2; /* Hace que el botón de igual ocupe dos columnas */
+}
+
+.equals-button:hover {
+    background-color: #45a049;
+}
+
+.equals-button:active {
+    background-color: #3e8e41;
+}
+
+.clear-button {
+    background-color: #f44336; /* Rojo para el botón 'C' */
+    color: white;
+    grid-column: span 2; /* Hace que el botón 'C' ocupe dos columnas */
+}
+
+.clear-button:hover {
+    background-color: #e53935;
+}
+
+.clear-button:active {
+    background-color: #d32f2f;
+}
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 10px; /* Opcional: añade espacio entre botones */
+}
+
+
+

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Simple</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="calculator-container">
+        <h1>Calculadora</h1>
+        <form class="calculator">
+            <input type="text" id="display" class="display" disabled value="0"> 
+            <div class="buttons">
+              <button type="button" onclick="appendToDisplay('7')">7</button>
+              <button type="button" onclick="appendToDisplay('8')">8</button>
+              <button type="button" onclick="appendToDisplay('9')">9</button>
+              <button type="button" onclick="appendToDisplay('/')" class="operator">/</button>
+              
+              <button type="button" onclick="appendToDisplay('4')">4</button>
+              <button type="button" onclick="appendToDisplay('5')">5</button>
+              <button type="button" onclick="appendToDisplay('6')">6</button>
+              <button type="button" onclick="appendToDisplay('*')" class="operator">*</button>
+              
+              <button type="button" onclick="appendToDisplay('1')">1</button>
+              <button type="button" onclick="appendToDisplay('2')">2</button>
+              <button type="button" onclick="appendToDisplay('3')">3</button>
+              <button type="button" onclick="appendToDisplay('-')" class="operator">-</button>
+              
+              <button type="button" onclick="appendToDisplay('0')">0</button>
+              <button type="button" onclick="appendToDisplay('.')">.</button>
+              <button type="button" onclick="calculateResult()" class="equals-button">=</button>
+              <button type="button" onclick="appendToDisplay('+')" class="operator">+</button>
+              
+              <button type="button" onclick="clearDisplay()" class="clear-button">C</button>
+          </div>
+        </form>
+    </main>
+    <script src="calculatorjs.js"></script>
+</body>
+</html>
